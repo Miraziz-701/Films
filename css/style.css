@@ -1,0 +1,168 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #161D25FF;
+}
+
+.search {
+    display: block;
+    margin: 50px 0 20px 50px;
+    height: 30px;
+}
+
+.choice {
+    margin: 10px 50px;
+    height: 40px;
+    width: 100px;
+    padding: 10px;
+    background-color: #304258FF;
+    color: white;
+    border: 1px solid white;
+}
+
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin: 20px;
+}
+
+.item {
+    display: flex;
+    background-color: #304258FF;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.box {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 380px;
+}
+
+.film {
+    color: white;
+}
+
+.title {
+    color: red;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+
+img {
+    width: 330px;
+    height: 580px;
+}   
+
+.year {
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper {
+    display: flex;
+    gap: 30px;
+}
+
+button {
+    background-color: #171D23FF;
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+.modal {
+    background-color: rgba(0, 0, 0, 0.9);
+    height: 100vh;
+    width: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    display: none;
+}
+
+.modal__content {
+    background-color: black;
+    width: 50%;
+    height: 70%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 30px;
+    border: 5px solid white;
+}
+
+.close {
+    color: white;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.modal__box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 50%;
+    padding-top: 100px;
+}
+
+.modal__photo {
+    width: 300px;
+    height: 100%;
+    background-size: cover;
+}
+
+.modal__title {
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+.modal__desc {
+    color: white;
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+.modal__link {
+    width: max-content;
+    color: white;
+    font-size: 20px;
+    border: 3px solid white;
+    padding: 5px;
+    background-image: linear-gradient(to right, red, blue);
+    margin-top: 40px;
+    font-weight: 700;
+}
